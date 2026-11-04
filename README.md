@@ -1,20 +1,36 @@
 <div align="center">
 
-# 嗨，我是 Rosy 🌹 · Hi, I'm Rosy
+<img src="assets/banner.svg" alt="Rosy · Rosynb666 · 把麻烦事做成一个按钮" width="100%">
 
-**把麻烦事做成一个按钮。**  
-**Turning annoying chores into a single button.**
+<br><br>
 
-DeepSeek Harness 插件作者 · JavaScript  
-DSH plugin author · JavaScript
+[精选项目](#精选项目--selected-work) · [在做的事](#最近在做--now) · [Issues](https://github.com/Rosynb666/Rosynb666/issues) · [GitHub](https://github.com/Rosynb666)
 
 </div>
 
 ---
 
-## 🧰 项目 · Projects
+## 最近在做 · Now
 
-### [dsh-whale-catch](https://github.com/Rosynb666/dsh-whale-catch) · 深海鱼篓 / Whale Catch
+> **数模台**：把国赛论文的进度、数字和合规，收进一个侧栏。
+>
+> A CUMCM paper workbench that keeps progress, numbers and compliance in one sidebar.
+
+我在做那种「装完就能用、用完少熬一小时」的 DeepSeek Harness 插件。界面可以简单，但底层不能糊弄：数字要能追溯，失败要说人话，检查要能自动跑。
+
+## 精选项目 · Selected Work
+
+### 01 · [数模台 / dsh-cumcm](https://github.com/Rosynb666/dsh-cumcm)
+
+给国赛论文一条看得见的生产线。右侧栏跟踪 **P0–P7** 进度与 `facts` 事实台账，一键体检、编译 PDF、预览论文；配套三角色（建模手 / 编程手 / 论文手）skill。
+
+A CUMCM paper workbench for DeepSeek Harness: P0–P7 progress, a traceable facts ledger, one-click checks and PDF compile, paired with a three-role modeling skill.
+
+`DSH plugin` `skill` `LaTeX` `MIT` · [README](https://github.com/Rosynb666/dsh-cumcm#readme)
+
+---
+
+### 02 · [深海鱼篓 / dsh-whale-catch](https://github.com/Rosynb666/dsh-whale-catch)
 
 零登记收进本场会话产出的文件：右侧栏用 DSH Document Preview 预览、行内差异、搜索排序、一键打包 zip 与归档。
 
@@ -23,26 +39,38 @@ A zero-registration basket for the files a session produces: Document Preview in
 [![stars](https://img.shields.io/github/stars/Rosynb666/dsh-whale-catch?style=flat-square&label=stars&color=2ea44f)](https://github.com/Rosynb666/dsh-whale-catch)
 [![npm](https://img.shields.io/npm/v/dsh-whale-catch?style=flat-square&color=4c8bf5)](https://www.npmjs.com/package/dsh-whale-catch)
 
-### [dsh-jiahao-mode](https://github.com/Rosynb666/dsh-jiahao-mode) · 嘉豪模式 / Jiahao Mode
+---
 
-不改变交付标准，只改变做事的方式：接活先开打，失败喊「卡了」但必须真重试，赢了要得瑟。
+### 03 · [嘉豪模式 / dsh-jiahao-mode](https://github.com/Rosynb666/dsh-jiahao-mode)
+
+不改变交付标准，只改变做事的方式：接活先开打，失败喊「卡了」但必须真重试，赢了要得瑟。三档嘴臭可调，右上角豪气值面板把每一步都演出来。
 
 Same delivery bar, a different working style: start before over-planning, say “stuck” only after a real retry, and celebrate the win.
 
-### [awesome-dsh-plugin](https://github.com/Rosynb666/awesome-dsh-plugin) · 插件索引 / Plugin Index
+[![stars](https://img.shields.io/github/stars/Rosynb666/dsh-jiahao-mode?style=flat-square&label=stars&color=2ea44f)](https://github.com/Rosynb666/dsh-jiahao-mode)
 
-DeepSeek Harness 的插件精选索引（fork）。想把自己的项目收进列表？直接开 PR。
+---
+
+### 04 · [awesome-dsh-plugin](https://github.com/Rosynb666/awesome-dsh-plugin)
+
+DeepSeek Harness 的插件精选索引（fork）。想让自己的项目被看见？来开 PR。
 
 A curated index of DSH plugins (fork). Want yours listed? Open a PR.
 
+`awesome list` `community` · [上游仓库](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)
+
+## 做事方式 · How I Build
+
+- **先跑通，再抽象。** 真实场景里跑不起来的设计，不配进 README。<br>Make it work in the real world before making it elegant.
+- **入口要短，反馈要快。** 一个按钮能解决的事，不写三页说明书。<br>Short entry points, fast feedback, no three-page manual.
+- **能自动检查的，绝不靠记忆。** 数字、排版、合规，都应该有机器能跑的底线。<br>If a machine can check it, don't leave it to memory.
+
+## 工具箱 · Toolbox
+
+`JavaScript` `Node.js` `Python` `LaTeX` `DeepSeek Harness` `Cordis`
+
 ---
 
-## 💭 一点自述 · A few notes
-
-- 喜欢「打开就能用」的工具，讨厌先读三页文档。<br>I like tools that work the moment you open them — no three-page manual first.
-- 好的插件应该像好用的手势：不需要教。<br>A good plugin should feel like a good gesture: no teaching required.
-- 新号，仓库比账号年龄长得快。<br>New account — the repos are growing faster than the account age.
-
----
-
+<div align="center">
 <sub>📮 有问题开 issue 最快 · PR 都欢迎<br>Issues are the fastest way · PRs welcome</sub>
+</div>
