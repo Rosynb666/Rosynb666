@@ -4,7 +4,7 @@
 
 <br><br>
 
-[精选项目](#精选项目--selected-work) · [在做的事](#最近在做--now) · [Issues](https://github.com/Rosynb666/Rosynb666/issues) · [GitHub](https://github.com/Rosynb666)
+[精选项目](#精选项目--selected-work) · [在做的事](#最近在做--now) · [开源贡献](#开源贡献--contributions) · [Issues](https://github.com/Rosynb666/Rosynb666/issues) · [GitHub](https://github.com/Rosynb666)
 
 </div>
 
@@ -58,6 +58,13 @@ DeepSeek Harness 的插件精选索引（fork）。想让自己的项目被看�
 A curated index of DSH plugins (fork). Want yours listed? Open a PR.
 
 `awesome list` `community` · [上游仓库](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)
+
+## 开源贡献 · Contributions
+
+- **VIctory-NVIDIA · Rust 性能优化** — GPU 回写时，我让同一内存块里的片段复用已有的索引数组。在 256 个块、每块 4 个同源片段的微基准里，每次整理的堆分配从 259 次降到 3 次。游戏内帧时间待实测。<br>
+  I reused the index buffer when ordering GPU readbacks. One synthetic workload went from 259 heap allocations per call to 3. [PR #4006](https://github.com/trustno1-coder/VIctory-NVIDIA/pull/4006)
+- **REA · 简体中文文档** — 我补齐了入门页和原生分析指南里的 5 处译文，读者现在可以跟着中文说明安装 JDK、下载 Ghidra。改动已合入上游。<br>
+  I translated five setup and native-analysis strings so Chinese readers can follow the JDK and Ghidra instructions in their own language. [PR #15097](https://github.com/morluto/rea/pull/15097)
 
 ## 做事方式 · How I Build
 
