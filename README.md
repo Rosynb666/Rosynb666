@@ -1,10 +1,14 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Rosy · Rosynb666 · 把麻烦事做成一个按钮" width="100%">
+<img src="assets/rosy-keycap.jpg" alt="Rosy（@Rosynb666）· 把麻烦事做成一个按钮。右侧是一枚刻着玫瑰的机械键帽。" width="100%">
 
 <br><br>
 
-[精选项目](#精选项目--selected-work) · [在做的事](#最近在做--now) · [开源贡献](#开源贡献--contributions) · [Issues](https://github.com/Rosynb666/Rosynb666/issues) · [GitHub](https://github.com/Rosynb666)
+我是 **Rosy**，写 DeepSeek Harness 插件。我做了**数模台**，方便写论文时查清每个数字从哪来。会话结束后，**深海鱼篓**把要交付的文件收在一起。
+
+I build tools for two parts of my workflow: tracing the numbers in a modeling paper and collecting the files a session produces.
+
+[精选项目](#精选项目--selected-work) · [在做的事](#最近在做--now) · [开源贡献](#开源贡献--contributions) · [Issues](https://github.com/Rosynb666/Rosynb666/issues)
 
 </div>
 
@@ -32,9 +36,9 @@ A CUMCM paper workbench for DeepSeek Harness: P0–P7 progress, a traceable fact
 
 ### 02 · [深海鱼篓 / dsh-whale-catch](https://github.com/Rosynb666/dsh-whale-catch)
 
-零登记收进本场会话产出的文件：右侧栏用 DSH Document Preview 预览、行内差异、搜索排序、一键打包 zip 与归档。
+自动收集本场会话产出的文件。点文件名就能预览，勾选后可以一起打包或归档。鲸鱼娘侧栏用光点提示文件已选中，读长清单时可以关掉动效。
 
-A zero-registration basket for the files a session produces: Document Preview in the sidebar, inline diffs, search & sort, zip and archive.
+The sidebar collects session files automatically. Click a filename to preview it, then select the files to zip or archive. A short particle trail confirms each selection, and motion can be switched off.
 
 [![stars](https://img.shields.io/github/stars/Rosynb666/dsh-whale-catch?style=flat-square&label=stars&color=2ea44f)](https://github.com/Rosynb666/dsh-whale-catch)
 [![npm](https://img.shields.io/npm/v/dsh-whale-catch?style=flat-square&color=4c8bf5)](https://www.npmjs.com/package/dsh-whale-catch)
