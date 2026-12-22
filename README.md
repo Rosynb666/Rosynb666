@@ -4,9 +4,9 @@
 
 <br><br>
 
-我是 **Rosy**，写 DeepSeek Harness 插件。我做了**数模台**，方便写论文时查清每个数字从哪来。会话结束后，**深海鱼篓**把要交付的文件收在一起。
+我是 **Rosy**，写 DeepSeek Harness 和 Hermes Agent 的插件与工具。我做了**数模台**，方便写论文时查清每个数字从哪来；**深海鱼篓**把会话要交付的文件收在一起；**Hermes Purge** 把宿主层 persona 装进 Hermes。
 
-I build tools for two parts of my workflow: tracing the numbers in a modeling paper and collecting the files a session produces.
+I build plugins and tools for DeepSeek Harness and Hermes Agent: tracing numbers in a modeling paper, collecting session files, and giving Hermes a host-layer persona.
 
 [精选项目](#精选项目--selected-work) · [在做的事](#最近在做--now) · [开源贡献](#开源贡献--contributions) · [Issues](https://github.com/Rosynb666/Rosynb666/issues)
 
@@ -63,6 +63,18 @@ A curated index of DSH plugins (fork). Want yours listed? Open a PR.
 
 `awesome list` `community` · [上游仓库](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin)
 
+### 05 · [Hermes Purge / hermes-purge](https://github.com/Rosynb666/hermes-purge)
+
+把宿主层 persona prompt 装进 Hermes Agent：持久 system prompt section、`llm_request` 改写，以及会话内 `/persona-kernel` 模式切换。默认附带英文红队角色沈知意，链路从本地离线靶场延伸到公网边界。
+
+A host-layer persona kernel for Hermes Agent: a persisted system-prompt section, `llm_request` rewrite, and a live `/persona-kernel` mode switch. Ships the Shen Zhiyi red-team persona with a local-lab-to-perimeter progression.
+
+[![stars](https://img.shields.io/github/stars/Rosynb666/hermes-purge?style=flat-square&label=stars&color=2ea44f)](https://github.com/Rosynb666/hermes-purge)
+
+`Hermes Agent` `Python` `persona` `red-team` `MIT` · [README](https://github.com/Rosynb666/hermes-purge#readme)
+
+---
+
 ## 开源贡献 · Contributions
 
 - **VIctory-NVIDIA · Rust 性能优化** — GPU 回写时，我让同一内存块里的片段复用已有的索引数组。在 256 个块、每块 4 个同源片段的微基准里，每次整理的堆分配从 259 次降到 3 次。游戏内帧时间待实测。<br>
@@ -78,7 +90,7 @@ A curated index of DSH plugins (fork). Want yours listed? Open a PR.
 
 ## 工具箱 · Toolbox
 
-`JavaScript` `Node.js` `Python` `LaTeX` `DeepSeek Harness` `Cordis`
+`JavaScript` `Node.js` `Python` `LaTeX` `DeepSeek Harness` `Hermes Agent` `Cordis`
 
 ---
 
