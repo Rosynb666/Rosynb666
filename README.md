@@ -65,9 +65,9 @@ A curated index of DSH plugins (fork). Want yours listed? Open a PR.
 
 ### 05 · [Hermes Purge / hermes-purge](https://github.com/Rosynb666/hermes-purge)
 
-把宿主层 persona prompt 装进 Hermes Agent：持久 system prompt section、`llm_request` 改写，以及会话内 `/persona-kernel` 模式切换。默认附带英文红队角色沈知意，链路从本地离线靶场延伸到公网边界。
+把宿主层 persona prompt 装进 Hermes Agent：持久 system prompt section、`llm_request` 改写，以及会话内 `/persona-kernel` 模式切换。默认附带英文红队角色沈知意，范围仅限本地离线靶场，禁止延伸到公网。
 
-A host-layer persona kernel for Hermes Agent: a persisted system-prompt section, `llm_request` rewrite, and a live `/persona-kernel` mode switch. Ships the Shen Zhiyi red-team persona with a local-lab-to-perimeter progression.
+A host-layer persona kernel for Hermes Agent: a persisted system-prompt section, `llm_request` rewrite, and a live `/persona-kernel` mode switch. Ships the Shen Zhiyi red-team persona. Scope is limited to the local offline lab; public-internet targets are prohibited.
 
 [![stars](https://img.shields.io/github/stars/Rosynb666/hermes-purge?style=flat-square&label=stars&color=2ea44f)](https://github.com/Rosynb666/hermes-purge)
 
